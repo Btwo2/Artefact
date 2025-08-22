@@ -88,4 +88,4 @@ Ao final, foram implementadas as frameworks LangChain e LangGraph para orquestra
 
 Adicionalmente, foi implementada uma interface gráfica utilizando PyQt5, permitindo uma interação mais intuitiva e acessível, além de facilitar a visualização dos resultados e do comportamento do assistente em tempo real. Essa abordagem modular, com fluxos condicionais e interface amigável, consolidou uma solução robusta e escalável para o tratamento de perguntas matemáticas.
 
-
+Com mais tempo de desenvolvimento, seria possível investir na elaboração de testes automatizados para validar a precisão da detecção de contextos matemáticos, a acurácia das respostas, o uso correto da ferramenta e a estabilidade geral do sistema. Testes unitários e de integração permitiriam maior confiança nas decisões tomadas pelo assistente, além de oferecer uma base sólida para futuras melhorias. A adição de logs estruturados e tratamento de exceções mais refinado também ajudariam a garantir um desempenho mais consistente em cenários reais de uso. 
