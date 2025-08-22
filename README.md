@@ -82,9 +82,9 @@ Inicialmente, foi implementado uma função capaz de identificar perguntas com c
 
 Para interpretar corretamente números escritos em palavras, foram utilizadas funções do tipo text2num, que convertiam sequências textuais numéricas em valores numéricos reais. Dessa forma, o assistente conseguia reconhecer frases como "dois mais três" e traduzi-las para uma forma computável, facilitando a análise e o processamento das perguntas com contexto matemático.
 
-Porém, ao ponderar melhor as possibilidade e complexidade, foi pensada uma alternativa mais robusta e escalável. 
+Nesse ponto, ao ponderar melhor as possibilidade e complexidade, foi pensada uma alternativa mais robusta e escalável. 
 
-Ao final, foram implementadas as frameworks LangChain e LangGraph para orquestrar a utilização condicional da ferramenta de cálculo. Com essa integração, o assistente passou a decidir dinamicamente quando acionar a ferramenta de cálculo, otimizando recursos e melhorando a experiência do usuário. Essa abordagem modular e baseada em fluxos permitiu uma maior flexibilidade, consolidando uma solução eficaz para o processamento de perguntas matemáticas dentro do assistente. Ao compreender variações linguísticas e estruturas numéricas mais elaboradas, o processamento das perguntas matemáticas se tornou mais eficiente e preciso.
+Foram estudadas e implementadas as frameworks LangChain e LangGraph para orquestrar a utilização condicional da ferramenta de cálculo. Com essa integração, o assistente passou a decidir dinamicamente quando acionar a ferramenta de cálculo, otimizando recursos e melhorando a experiência do usuário. Essa abordagem modular e baseada em fluxos permitiu uma maior flexibilidade, consolidando uma solução eficaz para o processamento de perguntas matemáticas dentro do assistente. Ao compreender variações linguísticas e estruturas numéricas mais elaboradas, o processamento das perguntas matemáticas se tornou mais eficiente e preciso.
 
 Adicionalmente, foi implementada uma interface gráfica utilizando PyQt5, permitindo uma interação mais intuitiva e acessível, além de facilitar a visualização dos resultados e do comportamento do assistente em tempo real. Essa abordagem modular, com fluxos condicionais e interface amigável, consolidou uma solução robusta e escalável para o tratamento de perguntas matemáticas.
 
