@@ -5,14 +5,14 @@ Uma aplicação de assistente de IA com interface PyQt5 integrada a LLMs da Groq
 ![alt text](<LangChain AI Assistant with a Calculator.png>)
 
 
-## 📦 Requisitos
+## Requisitos
 
 - Python **3.13.7** (recomenda-se uso de virtualenv)
 - Conta na [Groq](https://console.groq.com) com chave de API
 - Sistema operacional compatível com Qt (Windows, Linux ou macOS)
 
 
-## 🧪 Instalação em ambiente isolado
+## Instalação em ambiente isolado
 
 ```bash
 # Clone o repositório
@@ -31,7 +31,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## ⚙️ Configuração
+## Configuração
 
 1. **Obtenha sua chave API da Groq:**
    - Acesse [console.groq.com](https://console.groq.com)
@@ -45,13 +45,13 @@ pip install -r requirements.txt
    GROQ_API_KEY="sua_chave_api_aqui"
    ```
 
-## 🚀 Execução
+## Execução
 
 ```bash
 python test.py
 ```
 
-## 📋 Funcionalidades
+## Funcionalidades
 
 - **Interface gráfica moderna** com tema dark usando PyQt5
 - **Chat em tempo real** com assistente de IA
@@ -59,7 +59,7 @@ python test.py
 - **Processamento de linguagem natural** em português
 - **Indicadores visuais** quando ferramentas são utilizadas
 
-## 📖 Como usar
+## Como usar
 
 1. Execute a aplicação
 2. Digite sua mensagem no campo de entrada
@@ -67,7 +67,7 @@ python test.py
 4. Para cálculos matemáticos, o assistente automaticamente usará a calculadora
 5. Exemplo: "Quanto é 15 * 23?" → calculadora será ativada
 
-## 🛠️ Estrutura do código
+## Estrutura do código
 
 ```
 ├── test.py              # Arquivo principal da aplicação
@@ -75,3 +75,17 @@ python test.py
 ├── requirements.txt     # Dependências Python
 └── README.md           # Este arquivo
 ```
+
+# Lógica de Implementação
+
+Inicialmente, foi implementado uma função capaz de identificar perguntas com contexto matemático utilizando um limiar de decisão baseado em uma estrutura simples de if/else. Esse limiar atuava como um filtro inicial, verificando a presença de certos termos-chave via regex — especialmente radicais que sugeriam operações matemáticas, como "soma", "multiplica", "divide", entre outros — por meio de tabelas específicas de palavras.
+
+Para interpretar corretamente números escritos em palavras, foram utilizadas funções do tipo text2num, que convertiam sequências textuais numéricas em valores numéricos reais. Dessa forma, o assistente conseguia reconhecer frases como "dois mais três" e traduzi-las para uma forma computável, facilitando a análise e o processamento das perguntas com contexto matemático.
+
+Porém, ao ponderar melhor as possibilidade e complexidade, foi pensada uma alternativa mais robusta e escalável. 
+
+Ao final, foram implementadas as frameworks LangChain e LangGraph para orquestrar a utilização condicional da ferramenta de cálculo. Com essa integração, o assistente passou a decidir dinamicamente quando acionar a ferramenta de cálculo, otimizando recursos e melhorando a experiência do usuário. Essa abordagem modular e baseada em fluxos permitiu uma maior flexibilidade, consolidando uma solução eficaz para o processamento de perguntas matemáticas dentro do assistente. Ao compreender variações linguísticas e estruturas numéricas mais elaboradas, o processamento das perguntas matemáticas se tornou mais eficiente e preciso.
+
+Adicionalmente, foi implementada uma interface gráfica utilizando PyQt5, permitindo uma interação mais intuitiva e acessível, além de facilitar a visualização dos resultados e do comportamento do assistente em tempo real. Essa abordagem modular, com fluxos condicionais e interface amigável, consolidou uma solução robusta e escalável para o tratamento de perguntas matemáticas.
+
+
